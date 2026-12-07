@@ -88,169 +88,105 @@
 
         nav .email-link:hover { background: var(--accent); color: white; }
 
-        /* Page hero */
-main {
-    max-width: 900px;
-    margin: 0 auto;
-    padding: 6rem 2rem 3rem;
-}
+        /* Page */
+        main {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 6rem 2rem 3rem;
+        }
 
-main > h1 {
-    font-size: 2.5rem;
-    font-weight: 600;
-    margin-bottom: 1.5rem;
-    color: var(--primary-dark);
-}
+        main > h1 {
+            font-size: 2.5rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            color: var(--primary-dark);
+        }
 
         /* Sections */
         section {
-    padding-bottom: 2.5rem;
-    border-bottom: none;
-}
+            padding-bottom: 2.5rem;
+        }
 
-section .container {
-    max-width: none;
-    margin: 0;
-    padding: 0;
-}
-
-        /* Newsletter block */
-        .newsletter-section { background: transparent; }
-
-        .newsletter-section p { max-width: 820px; }
-
-        .newsletter-link {
-            display: inline-flex;
-            align-items: center;
-            gap: 0.5rem;
-            margin-top: 0.5rem;
-            color: var(--accent);
-            text-decoration: none;
+        section h2 {
+            font-size: 1.7rem;
             font-weight: 600;
-            font-size: 1.05rem;
-            transition: color 0.3s ease;
+            margin-bottom: 1.25rem;
+            color: var(--primary-dark);
         }
 
-        .newsletter-link:hover { color: var(--primary-dark); }
-
-        .newsletter-link::after {
-            content: '→';
-            font-style: normal;
-            transition: transform 0.2s ease;
+        /* Entries (title + meta line, no description) */
+        .entry {
+            margin-bottom: 2rem;
         }
 
-        .newsletter-link:hover::after { transform: translateX(3px); }
+        .entry:last-child { margin-bottom: 0; }
 
-        /* Article list */
-        .articles-section { background: transparent; }
-
-        .article-list { margin-top: 0.5rem; }
-
-        .article {
-            padding: 1.75rem 0;
-            border-bottom: 1px solid var(--border-subtle);
-        }
-
-        .article:first-child { padding-top: 0; }
-        .article:last-child { border-bottom: none; padding-bottom: 0; }
-
-        .article-meta {
-            font-family: 'Work Sans', sans-serif;
-            font-size: 0.8rem;
-            color: var(--text-secondary);
-            letter-spacing: 0.3px;
-            margin-bottom: 0.5rem;
-        }
-
-        .article h3 {
-            font-size: 1.4rem;
+        .entry h3 {
+            font-size: 1.3rem;
             font-weight: 600;
-            margin-bottom: 0.5rem;
             line-height: 1.3;
+            margin-bottom: 0.2rem;
         }
 
-        .article h3 a {
+        .entry h3 a {
             color: var(--accent);
             text-decoration: none;
             transition: color 0.3s ease;
         }
 
-        .article h3 a:hover { color: var(--primary-dark); }
+        .entry h3 a:hover { color: var(--primary-dark); }
 
-        .article p {
+        .entry-meta {
             font-size: inherit;
             color: var(--text-secondary);
-            max-width: 820px;
-            margin: 0;
         }
+
 
         /* Footer */
         footer {
-    padding: 3rem 2rem;
-    background: #f5f3ef;
-    text-align: center;
-}
+            padding: 3rem 2rem;
+            background: #f5f3ef;
+            text-align: center;
+        }
 
-footer p {
-    font-family: 'Work Sans', sans-serif;
-    font-size: 0.9rem;
-    color: var(--text-secondary);
-}
+        footer p {
+            font-family: 'Work Sans', sans-serif;
+            font-size: 0.9rem;
+            color: var(--text-secondary);
+        }
 
-footer a {
-    color: var(--accent);
-    text-decoration: none;
-}
+        footer a {
+            color: var(--accent);
+            text-decoration: none;
+        }
 
-footer a:hover {
-    text-decoration: underline;
-}
+        footer a:hover { text-decoration: underline; }
 
         /* Mobile */
         @media (max-width: 768px) {
-    nav {
-        padding: 0.8rem 0;
-    }
+            nav { padding: 0.8rem 0; }
 
-    nav .container {
-        padding: 0 1rem;
-    }
+            nav .container { padding: 0 1rem; }
 
-    nav ul {
-        gap: 0.8rem;
-    }
+            nav ul { gap: 0.8rem; }
 
-    nav a {
-        font-size: 0.82rem;
-    }
+            nav a { font-size: 0.82rem; }
 
-    nav .email-link {
-        padding: 0.4rem 0.75rem;
-        font-size: 0.82rem;
-    }
+            nav .email-link {
+                padding: 0.4rem 0.75rem;
+                font-size: 0.82rem;
+            }
 
-    main {
-        padding: 6.5rem 1.2rem 2rem;
-    }
+            main { padding: 6.5rem 1.2rem 2rem; }
 
-    main > h1 {
-        font-size: 2rem;
-    }
+            main > h1 { font-size: 2rem; }
 
-    main > p {
-        font-size: inherit;
-        line-height: 1.5;
-        margin-bottom: 2rem;
-    }
+            section h2 { font-size: 1.5rem; }
 
-    .workshop-title {
-        font-size: 1.2rem;
-    }
+            .entry h3 { font-size: 1.2rem; }
 
-    footer {
-        padding: 1.5rem 1.2rem;
-    }
-}
+            footer { padding: 1.5rem 1.2rem; }
+        }
     </style>
 </head>
 <body>
@@ -270,38 +206,27 @@ footer a:hover {
     </nav>
 
     <main>
-    <h1>Writing</h1>
+        <h1>Writing</h1>
 
-    <section class="newsletter-section">
-            <h2>Public Ambivalence Newsletter</h2>
-            <p>I recently started a newsletter about the social and political significance of ambivalent and incongruent feelings. The first piece is on <a href="https://lydiawilliamsonsawyer.substack.com/p/the-broken-promise-of-feeling-better-890" target="_blank" style="color: var(--accent);">The Broken Promise of Feeling Better</a>.</p>
-        </div>
-    </section>
-
-    <!-- Articles -->
-    <section class="articles-section">
-        <div class="container">
-            <h2>Articles</h2>
-            <div class="article-list">
-
-                <div class="article">
-                    <div class="article-meta">LSE Media Blog, June 2026</div>
-                    <h3><a href="https://blogs.lse.ac.uk/medialse/2026/06/19/indebted-or-empowered-feminism-in-the-age-of-financialisation/" target="_blank">Indebted or Empowered? Feminism in the Age of Financialisation</a></h3>
-                    <p>A reflection on the <em>New Mergers of Feminism and Finance</em> symposium hosted by LSE's Media and Communications Department. Examining how financialisation produces new forms of gendered indebtedness while simultaneously presenting finance as a route to women's empowerment.</p>
-                </div>
-
-                <div class="article">
-                    <div class="article-meta">The Beaver, The LSE Newspaper, February 2026</div>
-                    <h3><a href="https://thebeaverlse.co.uk/what-are-the-costs-of-a-cashless-future/" target="_blank">What Are the Costs of a Cashless Future?</a></h3>
-                    <p>Cash is disappearing. Everywhere we go, cafes, train stations, supermarkets, even at LSE, we are being pressured towards a world where only digital payments are accepted. We are told that abandoning cash will bring convenience and ease. Yet the quiet transition to a cashless future presents a risk to our civil liberties, digital security, and economic resilience. </p>
-                </div>
-
+        <section>
+            <div class="entry">
+                <h3><a href="https://blogs.lse.ac.uk/medialse/2026/06/19/indebted-or-empowered-feminism-in-the-age-of-financialisation/" target="_blank">Indebted or Empowered? Feminism in the Age of Financialisation</a></h3>
+                <p class="entry-meta">LSE Media Blog — June 2026</p>
             </div>
-        </div>
-        </section>
-</main>
 
-<footer>
+            <div class="entry">
+                <h3><a href="https://lydiawilliamsonsawyer.substack.com/p/the-broken-promise-of-feeling-better-890" target="_blank">The Broken Promise of Feeling Better: How the pursuit of relief keeps us trapped</a></h3>
+                <p class="entry-meta">Public Ambivalence Substack — May 2026</p>
+            </div>
+
+            <div class="entry">
+                <h3><a href="https://thebeaverlse.co.uk/what-are-the-costs-of-a-cashless-future/" target="_blank">What Are the Costs of a Cashless Future?</a></h3>
+                <p class="entry-meta">The Beaver, The LSE Newspaper — February 2026</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
         <p>© 2026 Lydia Williamson-Sawyer • <a href="mailto:lydiawilliamsonsawyer@gmail.com">lydiawilliamsonsawyer@gmail.com</a></p>
     </footer>
 
